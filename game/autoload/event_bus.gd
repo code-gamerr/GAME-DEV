@@ -12,3 +12,5 @@ signal focus_failed(reason: String)
 signal focus_cancelled
 signal focus_changed(current: float, maximum: float)
 signal upgrade_unlocked(upgrade_id: StringName)
+signal target_destroyed
+signal attack_failed

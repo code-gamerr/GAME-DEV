@@ -2,7 +2,7 @@ config_version=5
 
 [application]
 config/name="THIRD-SpacE Focus Thread"
-run/main_scene="res://scenes/main.tscn"
+run/main_scene="res://ui/main_menu.tscn"
 config/features=PackedStringArray("4.4")
 config/icon="res://icon.svg"
 
@@ -13,6 +13,7 @@ ProgressionService="*res://autoload/progression_service.gd"
 AccessibilityService="*res://autoload/accessibility_service.gd"
 SaveService="*res://autoload/save_service.gd"
 FocusTargetRegistry="*res://autoload/focus_target_registry.gd"
+GameManager="*res://autoload/game_manager.gd"
 
 [display]
 window/size/viewport_width=1280
